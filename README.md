@@ -16,3 +16,5 @@
 <a href="https://brosgames.io"> Bros games </a>
 <br>
 <p> Still adding more... </p>
+<br>
+<a href="Gamelink.html"> Next Page </a>
