@@ -1,7 +1,7 @@
 <h1> Welcome to Gamelink V 1.2 </h1>
 <h3> suggest a better name by emailing below or going to link </h3>
 <a href="https://forms.gle/JRfWtG2k75vBZiGD7"> Google Forms </a>
-<p> Add games by contacting: <strong> lukedwyer003@gmail.com </strong> </p>
+<p> Add games by typing in google form above </p>
 <hr>
 <a href="https://freezenova.com/"> Freezenova </a>
 <br>
