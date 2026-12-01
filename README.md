@@ -9,7 +9,7 @@
 <br>
 <a href="https://pizzaedition.io/"> Pizza Edition </a>
 <br>
-<a href="https://codehs.com/> Code HS" </a>
+<a href="https://codehs.com/"> Code HS </a>
 <br>
 <a href="https://everythingle.com"> Everythingle </a>
 <br>
