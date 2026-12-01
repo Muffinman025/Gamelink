@@ -17,4 +17,4 @@
 <br>
 <p> Still adding more... </p>
 <br>
-<a href="Gamelink.html"> Next Page </a>
+<a href="Version.html"> Version History </a>
