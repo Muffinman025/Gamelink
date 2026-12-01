@@ -10,8 +10,8 @@
 <br>
 <a href="https://codehs.com/> Code HS </a>
 <br>
-<a href="https://everythingle.com> Everythingle </a>
+<a href="https://everythingle.com"> Everythingle </a>
 <br>
-<a href="https://brosgames.io> Bros games </a>
+<a href="https://brosgames.io"> Bros games </a>
 <br>
 <p> Still adding more... </p>
