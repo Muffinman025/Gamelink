@@ -21,3 +21,29 @@
 <br>
 <a href="Hunter/Hunter.html"> Test Zone </a>
 </font>
+<!-- Hidden audio player set to loop -->
+<audio id="bg-music" loop>
+  <source src="bkg.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<!-- Floating play/pause button -->
+<button id="music-toggle" style="position: fixed; bottom: 20px; right: 20px; z-index: 1000; padding: 10px 15px; cursor: pointer;">
+  🎵 Play Music
+</button>
+
+<script>
+  const music = document.getElementById('bg-music');
+  const toggleBtn = document.getElementById('music-toggle');
+
+  toggleBtn.addEventListener('click', () => {
+    if (music.paused) {
+      music.play();
+      toggleBtn.textContent = '⏸️ Pause Music';
+    } else {
+      music.pause();
+      toggleBtn.textContent = '🎵 Play Music';
+    }
+  });
+</script>
+
