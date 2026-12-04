@@ -19,7 +19,7 @@
 <br>
 <a href="https://sites.google.com/view/voxel-site/gxmes/html?authuser=0"> Voxels </a>
 <br>
-<a href="404.html"> Roblox</a>
+<a href="Error/404.html"> Roblox</a>
 <br>
 <p> Still adding more... </p>
 <br>
