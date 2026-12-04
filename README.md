@@ -1,4 +1,4 @@
-<h1> Welcome to Gamelink V 1.3 </h1>
+<h1> Welcome to Gamelink V 1.3.5 </h1>
 <h3> suggest a better name by going to google forms link </h3>
 <a href="https://forms.gle/JRfWtG2k75vBZiGD7"> Google Forms </a>
 <p> Add games by typing in google form above </p>
